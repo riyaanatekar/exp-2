@@ -1,7 +1,7 @@
-Aim
+AIM:
 To perform basic list operations in Python such as storing data, finding highest and lowest values, calculating average, and sorting the list.
 
-Theory
+THEORY:
 Python provides a built-in data structure called a list to store multiple values in a single variable. Lists are ordered, mutable, and can contain elements of the same or different data types.
 Using Python’s built-in functions:
 
@@ -14,5 +14,14 @@ sum() and len() help calculate the average
 sort() arranges elements in ascending order
 These functions make data handling simple and efficient.
 
-Conclusion
+ALGORITHM:
+1)Start
+2)Declare the required variables
+3)Assign values to the variables or take input from the user
+4)Perform necessary operations (arithmetic or mathematical calculations)
+5)Use conditions to compare values if required
+6)Display the output
+7)Stop
+
+CONCLUSION:
 Thus, basic operations on lists were successfully performed using Python. The program demonstrates how Python simplifies data storage, processing, and sorting using minimal code and built-in functions.
